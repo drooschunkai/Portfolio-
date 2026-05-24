@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio & Dynamic CMS",
+  "description": "A highly professional, responsive developer portfolio with integrated blogs, case study carousels, and an authenticated dynamic CMS admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
